@@ -9,6 +9,10 @@
         :root{
             --size: 256px;
         }
+
+        body {
+            overflow-y: hidden;
+        }
         section{
             div.bg{
                 background: url(imgs/bg-steps.png) no-repeat center;
@@ -19,6 +23,20 @@
                 position: relative;
                 height: 600px;
                 width: 320px;
+
+                div.instructions{
+                    background-color: #000a;
+                    border-radius: 12px;
+                    corner-shape: squircle;
+                    color: #fff;
+                    text-align: center;
+                    position: absolute;
+                    padding: 0.4rem;
+                    top: 0.6rem;
+                    left: 0.6rem;
+                    width: 300px;
+
+                }
 
                 div#trainer{
                     background: url(imgs/steps-all.png) no-repeat;
@@ -60,11 +78,38 @@
         <main>
     <section>
         <div class="bg">
-            <div id="trainer" class="left"></div>
+            <div class="instructions">
+                Please press arrow keys: <br>
+                &larr; &uarr; &rarr; &darr;
+            </div>
+            <div id="trainer" class="center"></div>
         </div>
     </section>
     
     </main>
+    <script>
+        const trainer = document.getElementById('trainer');
+
+        
+        document.addEventListener('keyup', function(e) {
+            trainer.className = ''; 
+
+            switch(e.code) {
+                case 'ArrowLeft':
+                    trainer.classList.add('left');
+                    break;
+                case 'ArrowUp':
+                    trainer.classList.add('back');
+                    break;
+                case 'ArrowRight':
+                    trainer.classList.add('right');
+                    break;
+                case 'ArrowDown':
+                    trainer.classList.add('front');
+                    break;
+            }
+        });
+    </script>
 </body>
 
 </html>

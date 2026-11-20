@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05 - Advanced Selectors</title>
+    <link rel="stylesheet" href="../src/css/master.css">
+    <style>
+
+    
+    .anime-gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        grid-template-areas:
+            "ichigo salamander jotaro"
+            "naruto salamander denji"
+            "goku   goku       tanjiro";
+        gap: 6px;
+        padding: 6px;
+        background: #555657;
+        border-radius: 12px;
+        box-sizing: border-box;
+    }
+
+    .anime-gallery .item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: #222;
+        min-width: 0;
+        min-height: 0;
+    }
+
+    .anime-gallery .item img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .anime-gallery .item:hover img {
+        transform: scale(1.06);
+    }
+
+    .item-ichigo     { grid-area: ichigo; }
+    .item-salamander { grid-area: salamander; }
+    .item-jotaro     { grid-area: jotaro; }
+    .item-naruto     { grid-area: naruto; }
+    .item-denji      { grid-area: denji; }
+    .item-goku       { grid-area: goku; }
+    .item-tanjiro    { grid-area: tanjiro; }
+    </style>
+</head>
+<body class="css">
+    <a href="index.html" class="btn-home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+    </a>
+
+    <main>
+        <header class="mainmenu">
+            <h1>45-challenge-grid</h1>
+            <h3>Grid Areas: Irregular Gallery</h3>
+        </header>
+
+        <section>
+            <div class="anime-gallery">
+                <div class="item item-ichigo">
+                    <img src="imgs/ichigo.jpg" alt="Ichigo">
+                </div>
+                <div class="item item-salamander">
+                    <img src="imgs/salamander.png" alt="Salamander">
+                </div>
+                <div class="item item-jotaro">
+                    <img src="imgs/jotaro.jpg" alt="Jotaro">
+                </div>
+                <div class="item item-naruto">
+                    <img src="imgs/naruto.jpg" alt="Naruto">
+                </div>
+                <div class="item item-denji">
+                    <img src="imgs/denji.jpg" alt="Denji">
+                </div>
+                <div class="item item-goku">
+                    <img src="imgs/goku.jpg" alt="Goku">
+                </div>
+                <div class="item item-tanjiro">
+                    <img src="imgs/tanjiro.jpg" alt="Tanjiro">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05 - Advanced Selectors</title>
+    <link rel="stylesheet" href="../src/css/master.css">
+    <style>
+        body {
+            width: 100%;
+            margin: 0;
+            font-family: sans-serif;
+            
+            main {
+                width: 80%;
+                margin: 0 auto;
+
+                section {
+                    div.card {
+                        background-color: #f4f4f4;
+                        border-radius: calc(0.2rem * 2);
+                        padding: 1rem;
+                        margin: 2rem auto;
+                        /* Corregido: se eliminó la coma sobrante y se agregó una unidad válida */
+                        min-width: min(340px, 100%);
+                        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+                        h3.title {
+                            color: #333;
+                            margin: 0 0 0.5rem 0;
+                            font-size: clamp(1.2rem, 3vw, 2rem);
+                        }
+
+                        p.text {
+                            color: #555;
+                            text-align: justify;
+                            font-size: clamp(0.9rem, 2vw, 1.2rem);
+                        }
+
+                        button {
+                            background-color: #663399;
+                            border: none;
+                            border-radius: calc(0.2rem * 2);
+                            color: #fff;
+                            padding: 0.6rem 1rem;
+                            /* Corregido: se añadió 'px' al valor 326 */
+                            width: max(326px, 100%);
+                            cursor: pointer;
+                            font-weight: bold;
+                        }
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+<body class="css">
+    <a href="index.html" class="btn-home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+    </a>
+    
+    <main>
+        <header class="mainmenu">
+            <h1>41 - function</h1>
+            <h3>Lorem</h3>
+        </header>
+        
+        <section>
+            <h4>Math Functions:</h4>
+            <small>calc() | min() | max() | clamp()</small>
+            <div class="card">
+                <h3 class="title">Zelda Ocarina Remake</h3>
+                <p class="text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ea deserunt harum itaque maiores unde.
+                </p>
+                <button>Download</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
